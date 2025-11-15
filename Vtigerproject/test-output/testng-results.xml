@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-15T11:55:24 IST" name="Default suite" finished-at="2025-11-15T11:56:45 IST" duration-ms="80938">
+    <groups>
+    </groups>
+    <test started-at="2025-11-15T11:55:24 IST" name="Default test" finished-at="2025-11-15T11:56:45 IST" duration-ms="80938">
+      <class name="Vtigercontact.TC_VT_031_Test">
+        <test-method is-config="true" signature="reportConfig()[pri:0, instance:Vtigercontact.TC_VT_031_Test@75db5df9]" started-at="2025-11-15T11:55:23 IST" name="reportConfig" finished-at="2025-11-15T11:55:24 IST" duration-ms="1562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportConfig -->
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:Vtigercontact.TC_VT_031_Test@75db5df9]" started-at="2025-11-15T11:55:24 IST" name="openBrowser" finished-at="2025-11-15T11:55:36 IST" duration-ms="11719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:Vtigercontact.TC_VT_031_Test@75db5df9]" started-at="2025-11-15T11:55:36 IST" name="login" finished-at="2025-11-15T11:55:51 IST" duration-ms="15282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="contacts()[pri:0, instance:Vtigercontact.TC_VT_031_Test@75db5df9]" started-at="2025-11-15T11:55:51 IST" name="contacts" finished-at="2025-11-15T11:56:38 IST" duration-ms="46362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contacts -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:Vtigercontact.TC_VT_031_Test@75db5df9]" started-at="2025-11-15T11:56:38 IST" name="logout" finished-at="2025-11-15T11:56:43 IST" duration-ms="5073" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:Vtigercontact.TC_VT_031_Test@75db5df9]" started-at="2025-11-15T11:56:43 IST" name="closeBrowser" finished-at="2025-11-15T11:56:45 IST" duration-ms="2289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="reportBackup()[pri:0, instance:Vtigercontact.TC_VT_031_Test@75db5df9]" started-at="2025-11-15T11:56:45 IST" name="reportBackup" finished-at="2025-11-15T11:56:48 IST" duration-ms="2221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportBackup -->
+      </class> <!-- Vtigercontact.TC_VT_031_Test -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
